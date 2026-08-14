@@ -52,5 +52,10 @@
   "dependencies": {
     "memoize-fs": "^4.1.1"
   },
-  "packageManager": "pnpm@10.28.1"
+  "packageManager": "pnpm@10.28.1",
+  "pnpm": {
+    "overrides": {
+      "minimatch": "^10.2.3"
+    }
+  }
 }
